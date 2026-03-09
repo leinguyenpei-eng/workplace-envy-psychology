@@ -1,0 +1,301 @@
+participant_id,gender,age_group,job_tenure,industry,perceived_favoritism,workplace_envy,coping_strategy_score,job_satisfaction
+1,Male,46+,1-3 years,Tech,3.55,2.35,4.97,5.0
+2,Female,36-45,5+ years,Healthcare,2.98,2.19,3.87,4.76
+3,Non-binary / Prefer not to say,26-35,1-3 years,Healthcare,3.68,3.53,4.52,4.43
+4,Female,36-45,< 1 year,Other,4.47,3.91,4.69,4.9
+5,Female,36-45,3-5 years,Education,2.89,2.52,4.66,5.0
+6,Female,36-45,5+ years,Healthcare,2.89,2.62,5.0,5.0
+7,Male,46+,< 1 year,Education,4.52,4.41,2.98,2.79
+8,Male,26-35,1-3 years,Tech,3.79,2.66,3.43,4.94
+9,Female,36-45,< 1 year,Finance,2.68,2.79,3.0,4.69
+10,Male,26-35,1-3 years,Education,3.59,2.81,5.0,5.0
+11,Female,36-45,1-3 years,Finance,2.68,2.26,4.94,5.0
+12,Female,36-45,3-5 years,Finance,2.68,3.18,4.03,4.57
+13,Male,36-45,3-5 years,Other,3.32,3.37,4.18,4.53
+14,Male,36-45,3-5 years,Other,1.38,2.2,3.72,5.0
+15,Female,18-25,1-3 years,Education,1.55,2.64,5.0,5.0
+16,Male,26-35,5+ years,Education,2.59,2.37,4.52,5.0
+17,Female,46+,1-3 years,Education,2.19,2.59,4.41,5.0
+18,Female,46+,5+ years,Healthcare,3.38,2.61,4.83,5.0
+19,Female,18-25,3-5 years,Finance,2.28,2.4,4.76,4.89
+20,Male,18-25,< 1 year,Tech,1.83,1.81,4.84,5.0
+21,Female,18-25,3-5 years,Finance,4.42,3.52,3.36,4.61
+22,Female,36-45,1-3 years,Education,2.9,2.95,4.5,4.21
+23,Female,36-45,3-5 years,Healthcare,3.16,2.12,5.0,5.0
+24,Male,18-25,< 1 year,Other,1.82,3.36,4.93,4.28
+25,Female,26-35,< 1 year,Other,2.61,1.66,5.0,5.0
+26,Female,36-45,5+ years,Retail,3.2,1.87,4.3,4.5
+27,Male,36-45,1-3 years,Education,2.06,2.85,3.53,4.21
+28,Male,26-35,5+ years,Other,3.44,3.42,3.87,4.47
+29,Male,26-35,1-3 years,Tech,2.56,2.77,4.29,5.0
+30,Female,26-35,3-5 years,Retail,2.84,2.94,4.94,4.83
+31,Female,26-35,3-5 years,Tech,2.56,2.33,3.27,4.42
+32,Female,26-35,3-5 years,Retail,4.77,3.03,5.0,5.0
+33,Male,36-45,1-3 years,Healthcare,3.09,2.71,4.17,4.04
+34,Male,36-45,1-3 years,Other,2.15,1.61,4.47,4.35
+35,Female,36-45,< 1 year,Other,3.84,3.79,3.09,4.06
+36,Female,36-45,1-3 years,Tech,2.0,1.9,3.49,4.75
+37,Non-binary / Prefer not to say,18-25,3-5 years,Finance,3.29,2.19,5.0,4.78
+38,Male,26-35,5+ years,Other,1.34,1.38,4.93,5.0
+39,Female,18-25,5+ years,Finance,1.9,2.23,3.59,4.97
+40,Male,18-25,3-5 years,Other,3.28,2.37,3.53,4.47
+41,Female,36-45,5+ years,Education,3.76,2.48,4.15,4.24
+42,Female,46+,3-5 years,Healthcare,3.25,2.92,5.0,5.0
+43,Female,18-25,1-3 years,Healthcare,3.0,2.77,4.07,5.0
+44,Non-binary / Prefer not to say,26-35,5+ years,Healthcare,2.83,2.14,3.48,4.82
+45,Male,36-45,3-5 years,Retail,1.77,1.53,4.64,5.0
+46,Male,18-25,3-5 years,Finance,2.45,2.43,4.21,4.39
+47,Female,26-35,< 1 year,Finance,2.69,1.4,2.98,4.36
+48,Female,36-45,1-3 years,Finance,4.05,2.25,4.45,4.75
+49,Male,26-35,1-3 years,Education,3.41,2.34,4.28,4.97
+50,Male,18-25,5+ years,Other,1.51,1.56,5.0,5.0
+51,Male,26-35,3-5 years,Other,3.39,3.05,5.0,4.7
+52,Female,36-45,1-3 years,Finance,2.75,3.48,4.72,4.68
+53,Male,26-35,5+ years,Retail,2.49,2.89,4.01,3.98
+54,Male,18-25,< 1 year,Retail,3.65,2.88,3.43,5.0
+55,Male,36-45,1-3 years,Education,4.03,3.2,5.0,4.7
+56,Male,18-25,< 1 year,Other,3.94,2.46,4.43,5.0
+57,Male,36-45,3-5 years,Healthcare,2.34,2.19,4.52,5.0
+58,Female,18-25,5+ years,Tech,2.82,2.29,4.45,5.0
+59,Male,46+,1-3 years,Other,3.4,3.06,4.26,4.88
+60,Female,26-35,5+ years,Finance,3.98,2.61,4.23,5.0
+61,Male,26-35,1-3 years,Other,2.67,2.76,3.85,4.96
+62,Female,18-25,5+ years,Other,2.93,3.63,3.48,4.71
+63,Female,26-35,3-5 years,Tech,2.1,1.99,4.58,5.0
+64,Female,36-45,5+ years,Other,2.02,2.3,4.09,5.0
+65,Female,46+,< 1 year,Finance,3.83,3.58,3.39,4.0
+66,Male,26-35,5+ years,Finance,4.32,3.11,4.17,5.0
+67,Male,26-35,3-5 years,Education,3.04,2.78,4.07,4.36
+68,Female,36-45,1-3 years,Other,4.0,3.21,5.0,5.0
+69,Non-binary / Prefer not to say,46+,5+ years,Tech,3.43,2.92,2.33,4.07
+70,Female,26-35,1-3 years,Finance,2.52,1.77,5.0,4.81
+71,Female,26-35,5+ years,Education,3.43,2.87,5.0,4.98
+72,Female,26-35,< 1 year,Retail,4.48,3.84,2.32,3.24
+73,Female,36-45,3-5 years,Education,3.07,3.66,3.61,4.49
+74,Male,18-25,3-5 years,Tech,4.51,4.18,3.36,3.38
+75,Female,26-35,< 1 year,Healthcare,1.0,2.91,3.21,4.14
+76,Non-binary / Prefer not to say,26-35,1-3 years,Healthcare,3.84,2.57,3.8,3.78
+77,Male,36-45,< 1 year,Retail,3.18,3.32,3.23,3.92
+78,Female,18-25,1-3 years,Healthcare,2.83,2.63,5.0,3.84
+79,Male,26-35,1-3 years,Healthcare,3.18,4.24,4.25,3.15
+80,Female,26-35,3-5 years,Other,1.31,1.02,5.0,5.0
+81,Male,36-45,1-3 years,Tech,2.9,1.95,5.0,5.0
+82,Female,18-25,1-3 years,Other,3.42,2.43,3.61,4.96
+83,Female,26-35,3-5 years,Education,4.43,1.97,4.25,4.71
+84,Male,26-35,< 1 year,Retail,2.63,2.01,4.94,5.0
+85,Female,26-35,5+ years,Healthcare,2.37,1.69,3.88,5.0
+86,Female,26-35,5+ years,Tech,2.65,2.49,4.88,4.51
+87,Female,36-45,3-5 years,Retail,3.92,3.39,3.8,5.0
+88,Male,36-45,3-5 years,Other,3.4,4.15,3.37,4.17
+89,Male,26-35,5+ years,Retail,2.62,3.04,4.63,4.61
+90,Male,36-45,1-3 years,Tech,3.56,2.53,4.67,5.0
+91,Non-binary / Prefer not to say,26-35,< 1 year,Retail,3.19,2.08,4.31,5.0
+92,Female,18-25,1-3 years,Retail,3.97,3.53,4.72,3.46
+93,Female,18-25,5+ years,Education,2.47,1.36,4.13,5.0
+94,Female,26-35,< 1 year,Retail,2.81,3.77,4.24,3.86
+95,Female,36-45,3-5 years,Other,2.75,3.27,4.44,4.03
+96,Female,36-45,5+ years,Education,1.78,1.54,4.59,5.0
+97,Male,36-45,5+ years,Tech,3.37,1.62,5.0,5.0
+98,Female,26-35,3-5 years,Finance,3.33,3.75,2.94,4.14
+99,Male,26-35,< 1 year,Tech,3.1,2.58,4.98,4.79
+100,Female,18-25,5+ years,Finance,2.89,3.4,3.84,4.57
+101,Female,26-35,3-5 years,Finance,1.83,1.0,4.68,5.0
+102,Female,26-35,< 1 year,Tech,2.72,2.01,5.0,5.0
+103,Male,18-25,< 1 year,Healthcare,2.79,2.48,3.89,4.83
+104,Male,18-25,5+ years,Tech,2.38,2.26,3.5,4.48
+105,Male,26-35,3-5 years,Retail,2.95,2.26,3.39,5.0
+106,Male,36-45,5+ years,Other,3.46,3.31,4.43,4.7
+107,Male,46+,5+ years,Tech,4.8,2.93,3.28,4.82
+108,Female,46+,3-5 years,Other,3.26,2.65,5.0,5.0
+109,Female,36-45,3-5 years,Finance,3.33,2.88,2.75,4.76
+110,Male,26-35,1-3 years,Healthcare,3.03,2.98,5.0,4.59
+111,Male,36-45,1-3 years,Tech,1.37,2.12,4.69,5.0
+112,Female,36-45,1-3 years,Finance,3.08,1.86,4.6,5.0
+113,Female,18-25,3-5 years,Retail,3.15,1.62,4.39,5.0
+114,Female,26-35,3-5 years,Retail,5.0,4.69,3.67,3.17
+115,Female,36-45,5+ years,Tech,2.93,2.79,4.22,5.0
+116,Female,26-35,1-3 years,Tech,3.37,2.3,5.0,5.0
+117,Non-binary / Prefer not to say,26-35,3-5 years,Finance,3.07,3.73,3.9,3.8
+118,Female,26-35,3-5 years,Healthcare,2.05,2.11,4.66,4.99
+119,Male,18-25,3-5 years,Healthcare,4.13,4.1,3.4,3.6
+120,Female,26-35,3-5 years,Healthcare,3.78,3.11,4.06,4.72
+121,Male,26-35,1-3 years,Retail,3.81,4.53,3.68,3.87
+122,Female,18-25,3-5 years,Other,2.28,3.4,2.77,3.68
+123,Male,18-25,< 1 year,Finance,4.36,3.24,3.1,4.13
+124,Female,36-45,1-3 years,Other,1.84,2.58,4.86,5.0
+125,Female,26-35,1-3 years,Healthcare,3.63,3.43,4.08,5.0
+126,Female,26-35,3-5 years,Finance,5.0,4.76,3.23,3.57
+127,Female,26-35,5+ years,Healthcare,2.21,1.45,4.86,5.0
+128,Male,46+,3-5 years,Education,2.59,2.83,4.47,4.84
+129,Male,26-35,3-5 years,Other,3.19,3.45,3.57,4.48
+130,Male,26-35,3-5 years,Education,2.65,1.16,4.43,5.0
+131,Male,36-45,3-5 years,Healthcare,1.7,1.0,5.0,5.0
+132,Female,36-45,< 1 year,Education,3.16,1.27,4.24,4.74
+133,Male,18-25,1-3 years,Tech,2.14,1.9,4.93,5.0
+134,Non-binary / Prefer not to say,36-45,1-3 years,Other,3.53,3.42,2.77,4.27
+135,Female,26-35,1-3 years,Finance,2.27,3.22,4.77,4.42
+136,Female,26-35,< 1 year,Finance,4.49,3.55,4.23,5.0
+137,Male,18-25,< 1 year,Education,2.4,3.38,4.16,3.78
+138,Female,18-25,1-3 years,Education,2.81,1.52,5.0,4.93
+139,Female,36-45,5+ years,Tech,3.83,1.91,5.0,5.0
+140,Female,26-35,1-3 years,Education,1.99,1.96,5.0,5.0
+141,Female,26-35,1-3 years,Healthcare,3.3,3.05,2.84,5.0
+142,Female,36-45,1-3 years,Retail,4.28,3.34,3.1,3.86
+143,Male,36-45,3-5 years,Retail,1.65,1.0,4.61,5.0
+144,Female,18-25,1-3 years,Retail,3.27,2.7,4.3,4.79
+145,Male,26-35,1-3 years,Education,3.33,1.89,5.0,5.0
+146,Male,18-25,3-5 years,Finance,3.8,3.55,3.39,4.51
+147,Male,36-45,< 1 year,Tech,1.99,2.25,4.62,5.0
+148,Male,36-45,< 1 year,Retail,1.91,1.29,4.39,4.82
+149,Male,46+,1-3 years,Healthcare,3.57,2.58,3.91,5.0
+150,Male,18-25,< 1 year,Finance,3.37,2.08,3.58,5.0
+151,Non-binary / Prefer not to say,18-25,< 1 year,Healthcare,3.33,2.75,3.62,4.26
+152,Female,26-35,1-3 years,Tech,3.41,3.52,2.97,4.16
+153,Non-binary / Prefer not to say,26-35,5+ years,Education,2.49,1.6,4.1,5.0
+154,Female,18-25,3-5 years,Tech,3.31,3.14,4.83,4.85
+155,Male,46+,3-5 years,Retail,3.36,2.45,3.73,4.5
+156,Female,18-25,1-3 years,Healthcare,2.46,1.72,5.0,5.0
+157,Female,26-35,5+ years,Tech,4.78,3.59,4.23,4.28
+158,Male,36-45,1-3 years,Finance,3.53,2.19,4.64,5.0
+159,Female,26-35,< 1 year,Tech,2.03,1.63,4.17,5.0
+160,Male,36-45,3-5 years,Healthcare,3.69,2.18,5.0,5.0
+161,Female,18-25,< 1 year,Retail,2.22,3.51,3.52,4.51
+162,Female,26-35,1-3 years,Tech,3.81,3.11,4.19,3.12
+163,Male,18-25,3-5 years,Other,4.14,2.8,5.0,5.0
+164,Male,18-25,5+ years,Tech,2.36,2.37,4.37,4.14
+165,Female,46+,1-3 years,Healthcare,3.97,3.1,4.91,4.59
+166,Female,18-25,3-5 years,Retail,3.47,2.73,3.78,4.07
+167,Male,26-35,5+ years,Healthcare,3.84,3.53,3.89,3.57
+168,Non-binary / Prefer not to say,26-35,< 1 year,Tech,4.81,4.21,4.84,4.72
+169,Male,26-35,1-3 years,Healthcare,2.88,2.16,4.09,4.81
+170,Female,46+,1-3 years,Healthcare,2.42,1.85,5.0,5.0
+171,Non-binary / Prefer not to say,18-25,1-3 years,Other,2.3,1.99,5.0,5.0
+172,Male,36-45,1-3 years,Healthcare,2.37,1.0,4.66,5.0
+173,Male,46+,5+ years,Retail,3.03,1.56,5.0,5.0
+174,Male,26-35,3-5 years,Other,3.41,3.8,4.47,3.61
+175,Male,46+,3-5 years,Finance,3.35,3.96,4.15,4.57
+176,Male,18-25,1-3 years,Other,3.84,2.93,3.08,4.06
+177,Female,26-35,5+ years,Healthcare,3.11,3.07,3.61,3.62
+178,Male,26-35,5+ years,Other,4.41,3.66,3.68,3.87
+179,Female,36-45,5+ years,Tech,2.86,4.67,3.35,4.18
+180,Non-binary / Prefer not to say,46+,< 1 year,Education,5.0,4.58,3.87,4.07
+181,Female,26-35,3-5 years,Finance,3.66,2.91,4.32,4.52
+182,Female,36-45,< 1 year,Finance,2.33,1.53,3.88,5.0
+183,Male,18-25,1-3 years,Education,2.14,1.0,5.0,5.0
+184,Female,26-35,< 1 year,Retail,3.53,3.06,4.55,5.0
+185,Female,26-35,3-5 years,Tech,2.9,2.01,4.99,5.0
+186,Female,46+,3-5 years,Tech,3.74,2.05,5.0,5.0
+187,Male,26-35,< 1 year,Retail,3.53,2.46,4.98,5.0
+188,Female,26-35,1-3 years,Education,3.03,1.86,4.98,5.0
+189,Female,18-25,1-3 years,Other,2.34,3.38,3.93,4.19
+190,Male,18-25,1-3 years,Retail,1.74,2.46,3.23,4.52
+191,Male,18-25,< 1 year,Other,2.7,2.41,4.71,5.0
+192,Male,26-35,1-3 years,Retail,3.87,4.16,3.77,3.83
+193,Female,36-45,3-5 years,Healthcare,3.29,2.83,4.42,5.0
+194,Female,26-35,< 1 year,Tech,1.98,1.38,3.98,5.0
+195,Female,26-35,< 1 year,Retail,3.26,3.82,3.02,4.17
+196,Male,18-25,1-3 years,Education,3.45,3.25,4.78,4.61
+197,Male,36-45,5+ years,Tech,2.3,1.46,4.82,5.0
+198,Female,36-45,3-5 years,Healthcare,3.24,2.61,4.8,4.01
+199,Male,18-25,3-5 years,Other,3.15,2.08,4.58,5.0
+200,Male,36-45,1-3 years,Finance,2.07,1.07,5.0,5.0
+201,Female,26-35,3-5 years,Finance,3.42,3.5,4.58,4.95
+202,Male,18-25,< 1 year,Finance,3.6,4.3,3.2,2.15
+203,Female,26-35,3-5 years,Healthcare,4.07,2.27,4.55,5.0
+204,Male,26-35,5+ years,Healthcare,4.05,3.62,3.55,4.0
+205,Male,18-25,3-5 years,Healthcare,1.86,1.46,4.54,5.0
+206,Male,46+,5+ years,Tech,2.26,1.81,4.47,4.82
+207,Non-binary / Prefer not to say,36-45,3-5 years,Retail,3.56,2.52,4.52,5.0
+208,Female,36-45,< 1 year,Finance,3.56,2.33,4.12,4.42
+209,Non-binary / Prefer not to say,26-35,5+ years,Retail,3.56,2.97,5.0,4.55
+210,Female,26-35,< 1 year,Other,5.0,3.22,3.43,5.0
+211,Male,36-45,3-5 years,Healthcare,3.61,3.16,3.95,4.35
+212,Female,26-35,< 1 year,Education,4.12,3.24,3.74,4.45
+213,Female,18-25,< 1 year,Finance,3.96,3.01,5.0,5.0
+214,Female,26-35,1-3 years,Other,3.69,2.38,4.57,5.0
+215,Male,36-45,1-3 years,Healthcare,2.82,2.09,5.0,5.0
+216,Female,26-35,1-3 years,Education,3.78,3.6,2.84,4.06
+217,Male,18-25,3-5 years,Education,2.4,2.59,4.52,5.0
+218,Male,36-45,< 1 year,Healthcare,2.89,1.85,5.0,5.0
+219,Female,18-25,< 1 year,Tech,2.66,2.47,4.45,5.0
+220,Female,26-35,3-5 years,Education,3.17,3.23,4.79,5.0
+221,Male,18-25,1-3 years,Retail,5.0,2.63,3.95,5.0
+222,Male,26-35,3-5 years,Healthcare,1.42,2.03,5.0,5.0
+223,Female,36-45,3-5 years,Education,3.72,2.57,5.0,5.0
+224,Female,26-35,5+ years,Finance,1.65,2.19,4.26,4.5
+225,Female,18-25,3-5 years,Retail,2.68,1.87,4.35,5.0
+226,Non-binary / Prefer not to say,36-45,1-3 years,Tech,4.08,1.98,5.0,4.84
+227,Female,36-45,3-5 years,Other,3.16,1.56,5.0,5.0
+228,Male,36-45,1-3 years,Healthcare,2.13,2.11,4.18,4.72
+229,Female,18-25,1-3 years,Healthcare,2.46,2.46,4.1,4.85
+230,Female,26-35,5+ years,Tech,3.71,2.39,4.23,5.0
+231,Male,46+,1-3 years,Tech,2.44,2.71,3.34,4.67
+232,Female,36-45,5+ years,Finance,3.29,1.61,4.13,5.0
+233,Male,18-25,5+ years,Healthcare,3.14,2.64,3.61,5.0
+234,Female,18-25,5+ years,Other,2.51,1.46,4.31,5.0
+235,Female,26-35,5+ years,Tech,5.0,3.34,3.97,4.23
+236,Female,46+,1-3 years,Healthcare,3.67,3.04,4.3,5.0
+237,Female,26-35,1-3 years,Healthcare,1.28,1.0,5.0,5.0
+238,Female,26-35,3-5 years,Tech,3.27,2.49,3.68,4.12
+239,Female,18-25,1-3 years,Tech,2.5,3.01,4.84,5.0
+240,Female,36-45,3-5 years,Finance,3.87,2.72,4.13,5.0
+241,Male,36-45,3-5 years,Finance,2.39,2.82,4.2,4.56
+242,Female,26-35,3-5 years,Finance,3.0,1.81,5.0,5.0
+243,Male,36-45,1-3 years,Education,3.55,3.3,3.23,4.08
+244,Female,46+,< 1 year,Education,3.88,4.14,3.91,3.96
+245,Female,18-25,1-3 years,Tech,2.02,1.0,5.0,5.0
+246,Female,26-35,< 1 year,Finance,2.8,1.92,4.98,5.0
+247,Male,26-35,5+ years,Other,2.67,2.81,4.44,4.24
+248,Male,36-45,1-3 years,Finance,2.51,2.17,5.0,4.59
+249,Female,26-35,< 1 year,Education,4.69,3.87,3.31,4.66
+250,Male,36-45,< 1 year,Healthcare,3.46,2.46,4.02,4.43
+251,Male,36-45,3-5 years,Retail,1.97,2.04,4.15,4.63
+252,Male,26-35,3-5 years,Retail,3.93,3.05,3.74,3.37
+253,Non-binary / Prefer not to say,46+,1-3 years,Finance,5.0,4.62,2.98,3.03
+254,Female,26-35,< 1 year,Other,4.03,3.4,4.8,3.91
+255,Male,18-25,1-3 years,Tech,1.73,2.08,5.0,5.0
+256,Male,36-45,1-3 years,Tech,2.66,2.11,4.15,5.0
+257,Male,36-45,3-5 years,Retail,4.24,3.0,3.57,4.07
+258,Female,26-35,3-5 years,Retail,2.46,1.98,4.94,5.0
+259,Female,36-45,1-3 years,Tech,3.5,3.18,3.68,4.85
+260,Male,46+,1-3 years,Healthcare,3.8,2.78,4.69,4.71
+261,Male,26-35,5+ years,Tech,2.27,2.36,4.58,3.82
+262,Male,46+,1-3 years,Healthcare,3.05,4.08,2.6,4.68
+263,Female,18-25,3-5 years,Retail,1.0,2.01,5.0,4.7
+264,Female,18-25,< 1 year,Finance,2.18,1.88,5.0,4.64
+265,Male,18-25,1-3 years,Healthcare,2.87,3.36,3.56,4.73
+266,Male,46+,< 1 year,Healthcare,1.98,1.7,4.46,5.0
+267,Male,36-45,3-5 years,Tech,4.57,2.11,4.75,5.0
+268,Non-binary / Prefer not to say,18-25,5+ years,Healthcare,1.81,1.18,5.0,5.0
+269,Male,26-35,1-3 years,Education,2.7,1.11,5.0,5.0
+270,Female,26-35,< 1 year,Other,3.22,2.48,5.0,5.0
+271,Female,18-25,< 1 year,Other,4.4,3.45,3.82,4.63
+272,Male,46+,1-3 years,Tech,1.81,3.06,3.57,4.53
+273,Male,36-45,< 1 year,Other,4.15,3.52,2.95,4.0
+274,Male,26-35,< 1 year,Retail,3.11,2.51,3.86,4.74
+275,Female,46+,3-5 years,Retail,2.22,2.71,4.26,4.41
+276,Female,26-35,1-3 years,Finance,3.52,1.36,5.0,5.0
+277,Female,46+,1-3 years,Finance,3.28,2.93,3.82,3.69
+278,Female,36-45,5+ years,Healthcare,2.56,2.88,4.36,4.68
+279,Male,36-45,< 1 year,Tech,3.16,1.66,4.74,5.0
+280,Non-binary / Prefer not to say,18-25,5+ years,Healthcare,2.75,3.25,4.87,4.12
+281,Female,46+,1-3 years,Healthcare,3.2,2.96,5.0,4.96
+282,Male,26-35,5+ years,Finance,3.7,2.73,3.9,5.0
+283,Non-binary / Prefer not to say,18-25,3-5 years,Retail,4.53,3.96,3.38,4.29
+284,Female,18-25,5+ years,Finance,1.99,3.58,4.62,3.63
+285,Female,26-35,5+ years,Tech,5.0,3.93,4.21,3.61
+286,Female,26-35,1-3 years,Other,1.34,1.78,5.0,5.0
+287,Female,36-45,5+ years,Other,2.96,2.26,4.89,4.74
+288,Female,46+,1-3 years,Retail,3.63,2.38,4.18,4.83
+289,Male,18-25,1-3 years,Other,3.35,3.39,4.39,4.72
+290,Male,36-45,1-3 years,Education,2.54,1.72,5.0,5.0
+291,Female,18-25,3-5 years,Other,2.91,2.6,4.91,5.0
+292,Male,36-45,< 1 year,Tech,2.66,2.06,4.93,4.68
+293,Male,36-45,3-5 years,Healthcare,2.57,2.68,5.0,4.73
+294,Female,26-35,3-5 years,Healthcare,3.86,3.35,4.81,4.76
+295,Female,36-45,3-5 years,Tech,3.42,3.58,4.86,3.69
+296,Female,26-35,5+ years,Tech,2.48,1.93,5.0,5.0
+297,Non-binary / Prefer not to say,26-35,1-3 years,Education,3.91,2.96,4.05,4.58
+298,Male,36-45,1-3 years,Retail,3.38,2.14,4.64,5.0
+299,Male,26-35,1-3 years,Education,3.83,2.79,5.0,5.0
+300,Male,26-35,1-3 years,Tech,3.67,3.26,3.46,4.92
